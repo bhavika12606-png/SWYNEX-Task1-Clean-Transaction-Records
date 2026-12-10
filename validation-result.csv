@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Revenue should equal Quantity × Unit Price,Revenue calculated correctly,PASS,Screenshot_T01
+T02,Missing or empty input,Record with missing unit_price should be quarantined,Record moved to Quarantine_Prices,PASS,Screenshot_T02
+T03,Constraint violation,Record with invalid date should be quarantined,Record moved to Quarantine_Dates,PASS,Screenshot_T03
